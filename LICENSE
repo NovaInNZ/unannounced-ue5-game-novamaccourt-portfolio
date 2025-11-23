@@ -1,0 +1,39 @@
+UE5 Gameplay Code – Portfolio License
+Copyright (c) 2025 Nova MacCourt
+
+This repository contains selected C++ gameplay and systems code from a
+Unreal Engine 5 project, shared solely for portfolio review and
+educational purposes.
+
+Permission is hereby granted to any person viewing this repository to:
+
+  • View, read, and clone the code for personal, educational, or
+    hiring-evaluation purposes.
+  • Reference this code in written or verbal discussion (e.g. in
+    interviews, articles, talks, or code reviews), provided that
+    proper credit is given to the original author, Nova MacCourt.
+
+The following are NOT permitted without prior written permission
+from Nova MacCourt:
+
+  • Using this code or any substantial portion of it in a commercial
+    product, service, or project.
+  • Redistributing this code as part of any engine, framework,
+    template, asset pack, or similar library (paid or free).
+  • Rebranding this code or representing it as your own work.
+
+This repository does not grant any rights to:
+
+  • Any game, studio, or product trademarks, logos, or branding.
+  • Any art, 2D/3D assets, UI designs, audio, music, or other
+    non-code content associated with Nova MacCourt’s projects.
+  • Any third-party libraries, plugins, or tools used in the
+    original project(s).
+
+THE CODE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE CODE OR THE USE OR OTHER DEALINGS IN THE CODE.
